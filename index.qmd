@@ -2,6 +2,8 @@
 title: "Curious Hugo"
 ---
 
-This is a Quarto website.
+I am Hugo. 
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I saw a YouTube video from the onionboots channel called [_"A Web Revival: the Internet didn't die, you're just not on it."_](https://youtu.be/tkUgOT22F5s?si=Ne4fNMlndX_Z65Yj) I decided then and there that I had to be on it and opened this Neocities website.
+
+

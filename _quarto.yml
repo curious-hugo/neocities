@@ -1,9 +1,12 @@
 project:
   type: website
+  output-dir: docs
+  execute-dir: project
 
 website:
   title: "Curious Hugo"
   navbar:
+    background: secondary
     left:
       - href: index.qmd
         text: Home
@@ -12,10 +15,10 @@ website:
 format:
   html:
     theme:
-      - cosmo
-      - brand
+    #  - cyborg
+      - superhero
+    mainfont: monospace
     css: styles.css
     toc: true
-
 
 
